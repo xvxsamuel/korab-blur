@@ -1,0 +1,12 @@
+Korab Blur
+
+Korab Blur is made for korab.design from Aileron 0.102 by Sora Sagano (dot colon),
+which is dedicated to the public domain under CC0 1.0 Universal.
+Aileron: https://dotcolon.net/fonts/aileron/
+
+Korab Blur is licensed under the SIL Open Font License, Version 1.1. See OFL.txt.
+Copyright 2026 The Korab Blur Project Authors (https://korab.design)
+No Reserved Font Names are declared.
+
+FF Blur by Neville Brody was a visual reference. None of its outlines or files are
+included, and no affiliation or endorsement is implied.
