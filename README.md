@@ -6,6 +6,8 @@ Korab Blur is a variable display typeface I created for [korab.design](https://k
 
 **[Download the latest release](https://github.com/xvxsamuel/korab-blur/releases/latest)**
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xvxsamuel)
+
 ## Use
 
 ```css
